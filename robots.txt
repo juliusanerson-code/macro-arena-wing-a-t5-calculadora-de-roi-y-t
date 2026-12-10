@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://macro-arena-wing-a-t5-calculadora-de-roi-y-t.pages.dev/sitemap.xml
